@@ -1,6 +1,24 @@
-# Simple Compiler - Advanced C++ Compiler Technology
+# 🔧 SimpleCompiler - Compilador para Linguagem Customizada
 
-Um compilador completo implementado em C++17, demonstrando conceitos avançados de compiladores, análise léxica, sintática, semântica, geração de código e otimização.
+<div align="center">
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Compiler-Design-FF5722?style=for-the-badge" alt="Compiler">
+  <img src="https://img.shields.io/badge/AST-Parser-9C27B0?style=for-the-badge" alt="AST">
+  <img src="https://img.shields.io/badge/Multi-Target-4CAF50?style=for-the-badge" alt="Multi Target">
+</div>
+
+<br>
+
+<div align="center">
+  <h2>🚀 Compilador Completo para Linguagem Customizada</h2>
+  <p><em>Implementação completa de um compilador em C++17 com análise léxica, sintática, semântica, geração de código e otimização</em></p>
+</div>
+
+---
+
+## 🎯 Visão Geral
+
+O **SimpleCompiler** é um compilador completo desenvolvido do zero, demonstrando conceitos avançados de construção de compiladores, análise de linguagens e geração de código. Este projeto representa uma implementação completa de todas as fases de compilação, com foco em robustez, eficiência e extensibilidade.
 
 ## 🚀 Características Principais
 
